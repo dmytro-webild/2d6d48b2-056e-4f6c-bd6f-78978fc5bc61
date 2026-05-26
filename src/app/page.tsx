@@ -232,7 +232,7 @@ export default function LandingPage() {
         variant: "radial-gradient"}}
       tag="Get in Touch"
       title="Experience Bese Firsthand"
-      description="Visit our boutique in Addis Ababa or connect with our specialists for a personalized consultation. We are here to assist you in finding your perfect luxury timepiece."
+      description="Visit our boutique in Addis Ababa or connect with our specialists for a personalized consultation. We are here to assist you in finding your perfect luxury timepiece. You can reach us by phone at 0911037526 or on Telegram at @besefc."
       imageSrc="http://img.b2bpic.net/free-photo/man-looking-his-watch_53876-13503.jpg"
       imageAlt="Luxury watch store interior"
       mediaAnimation="slide-up"
